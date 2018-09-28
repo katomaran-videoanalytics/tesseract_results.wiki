@@ -8,6 +8,17 @@
 
 ## TESTING WITH RECTANGLE SHAPED NUMBER PLATE
 
+**INPUT IMAGES**
+
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/num1.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/rec_c1.jpg) |![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/rec_g1.jpg) |
+|:---:|:---:|:---:|
+| **IMAGE 1**  | **IMAGE 2**| **IMAGE 3** |
+_UNCROPPED IMAGES_ | _CROPPED IMAGES_ | GRAY_SCALED IMAGES |
+
+***
+
+
+**RESULTS**
 
 | ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/cropped_result.png) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/cropped-psm13.png)
 |:---:|:---:|
