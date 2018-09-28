@@ -5,7 +5,7 @@
 
 | ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/withoutfilter.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/google%20compare.png)
 |:---:|:---:|
-| **TABLE 1**  | **TABLE 2**|
+| **TABLE 3**  | **TABLE 4**|
  _COMPARISON OF GOOGLE VISION OCR (BEFORE ALIGN VS AFTER ALIGN  WITHOUT FILTER)_  | _COMPARISON OF GOOGLE VISION OCR (BEFORE ALIGN VS AFTER ALIGN  WITH FILTER)_
 
 
