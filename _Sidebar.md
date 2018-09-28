@@ -2,12 +2,12 @@
 
 **RECTANGLE NUMBER PLATE**
 
-[TSSERACT OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/Testing_rectangle_number_plate)
+[TESSERACT OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/TESSERACT_FOR_RECTANGLE)
 
-[GOOGLE VISION OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_OCR_TESTING1)
+[GOOGLE VISION OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_RECTANGLE)
 
 **SQUARE NUMBER PLATE**
 
-[TSSERACT OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/Testing_Square_number_plate)
+[TESSERACT OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/TESSERACT_FOR_SQUARE)
 
-[GOOGLE VISION OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_OCR_TESTING2)
+[GOOGLE VISION OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_SQUARE)
