@@ -3,6 +3,12 @@
 ### RESULTS
 
 
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/withoutfilter.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/google%20compare.png)
+|:---:|:---:|
+| **TABLE 1**  | **TABLE 2**|
+ _COMPARISON OF GOOGLE VISION OCR (BEFORE ALIGN VS AFTER ALIGN  WITHOUT FILTER)_  | _COMPARISON OF GOOGLE VISION OCR (BEFORE ALIGN VS AFTER ALIGN  WITH FILTER)_
+
+
 **Tab 3: COMPARISON OF GOOGLE VISION OCR (BEFORE ALIGN VS AFTER ALIGN  WITHOUT FILTER)**
 
 These are the output obtained from **GOOGLE VISION API**.
