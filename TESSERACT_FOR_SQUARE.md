@@ -33,7 +33,7 @@ Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
 | ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_psm12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_psm13.png)
 |:---:|:---:|
-| **TABLE 1**  | **TABLE 2**|
+| **TABLE 3**  | **TABLE 4**|
 **_SQUARE CROPPED IMAGE WITH PSM 12_**  |**_SQUARE CROPPED IMAGE WITH PSM 13_**
 
 
@@ -55,7 +55,7 @@ Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
 | ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_gray_psm12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_gray_psm13.png)
 |:---:|:---:|
-| **TABLE 1**  | **TABLE 2**|
+| **TABLE 5**  | **TABLE 6**|
 **_GRAY SQUARE CROPPED IMAGE WITH PSM 12_**  |**_GRAY SQUARE CROPPED IMAGE WITH PSM 13_**
 
 **Tab 5:** These are the output obtained from **tesseract 4.0**.
