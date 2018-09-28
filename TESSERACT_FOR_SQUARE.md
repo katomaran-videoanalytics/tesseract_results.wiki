@@ -9,11 +9,10 @@
 ## TESTING WITH SQUARE SHAPED NUMBER PLATE
 
 
-| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/withoutfilter.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/google%20compare.png)
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_uncrop12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_uncrop13.png)
 |:---:|:---:|
 | **TABLE 1**  | **TABLE 2**|
-
- _square uncropped image with psm12_  | _square uncropped image with psm12_
+**_SQUARE UNCROPPED IMAGE WITH PSM 12_**  | **_SQUARE UNCROPPED IMAGE WITH PSM 13_**
 
 
 **Tab 1:** These are the output obtained from **tesseract 4.0.**
@@ -32,6 +31,12 @@ Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
 **NOTE:** The results are **not satisfied**.
 
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_psm12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_psm13.png)
+|:---:|:---:|
+| **TABLE 1**  | **TABLE 2**|
+**_SQUARE CROPPED IMAGE WITH PSM 12_**  |**_SQUARE CROPPED IMAGE WITH PSM 13_**
+
+
 **Tab 3:** These are the output obtained from **tesseract 4.0**.
 
 **INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
@@ -47,6 +52,11 @@ Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
 Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
 **NOTE:** The results are **not satisfied**.  
+
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_gray_psm12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_gray_psm13.png)
+|:---:|:---:|
+| **TABLE 1**  | **TABLE 2**|
+**_GRAY SQUARE CROPPED IMAGE WITH PSM 12_**  |**_GRAY SQUARE CROPPED IMAGE WITH PSM 13_**
 
 **Tab 5:** These are the output obtained from **tesseract 4.0**.
 
