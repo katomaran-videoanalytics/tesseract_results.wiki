@@ -1,5 +1,15 @@
 ## MODEL USED:GOOGLE VISION 
 
+
+### INPUT IMAGES
+
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/num11.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/squ_c.jpg) |![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/squ_g.jpg) |
+|:---:|:---:|:---:|
+| **IMAGE 1**  | **IMAGE 2**| **IMAGE 3** |
+_UNCROPPED IMAGES_ | _CROPPED IMAGES_ | GRAY_SCALED IMAGES |
+
+***
+
 ### RESULTS
 
 
