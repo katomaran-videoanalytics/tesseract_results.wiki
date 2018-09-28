@@ -9,6 +9,13 @@
 ## TESTING WITH SQUARE SHAPED NUMBER PLATE
 
 
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/withoutfilter.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/google%20compare.png)
+|:---:|:---:|
+| **TABLE 1**  | **TABLE 2**|
+
+ _square uncropped image with psm12_  | _square uncropped image with psm12_
+
+
 **Tab 1:** These are the output obtained from **tesseract 4.0.**
 
 **INPUT:**  The images are **uncropped** and given as input.
