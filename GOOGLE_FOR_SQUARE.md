@@ -2,6 +2,12 @@
 
 ### RESULTS
 
+
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_google_uncrop.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_google_crop.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_google_gray.png) |
+|:---:|:---:|:---:|
+| **TABLE 7**  | **TABLE 8**|  **TABLE 9** |
+ _UNCROPPED GOOGLE VISION OUTPUT_  | _CROPPED GOOGLE VISION OUTPUT_ | _CROPPED GRAY_SCALE GOOGLE VISION OUTPUT_ |
+
 **Tab 7:  GOOGLE VISION OCR (UNCROPPED IMAGE AS INPUT)**
 
 These are the output obtained from **GOOGLE VISION API**.
