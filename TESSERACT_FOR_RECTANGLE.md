@@ -8,6 +8,12 @@
 
 ## TESTING WITH RECTANGLE SHAPED NUMBER PLATE
 
+
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/cropped_result.png) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/cropped-psm13.png)
+|:---:|:---:|
+| **TABLE 1**  | **TABLE 2**|
+_(tessaract with config=('-l eng --oem 3 --psm 12') )_ | _(tessaract with config=('-l eng --oem 3 --psm 13') )_
+
 **Tab 1:** These are the output obtained from **tesseract 4.0.**
 
 **INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
