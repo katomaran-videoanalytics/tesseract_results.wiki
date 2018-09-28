@@ -1,5 +1,5 @@
-**Basic things to learn**
+**Testing**
 
-[Machine Learning](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Machine-learning)
+[Rectagle_plate](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/Testing_rectangle_number_plate)
 
-[Convolutional neural network](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Convolutional-neural-network)
+[Square_plate](https://github.com/katomaran-videoanalytics/AnimalRecognition/wiki/Testing_rectangle_number_plate)
