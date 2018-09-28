@@ -1,0 +1,7 @@
+# Basic Information
+
+**MODEL USED:** TESSERACT OCR
+
+**VERSION:** 4.0 BETA
+
+**SYSTEM USED:** UBUNTU 16.04
