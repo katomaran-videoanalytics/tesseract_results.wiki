@@ -30,7 +30,7 @@ These are the output obtained from **GOOGLE VISION API**.
 
 These are the output obtained from **GOOGLE VISION API.**
 
-INPUT:  The images are **cropped** manually and given as input.The number plate is cropped perfectly and straighted and given as input for Google Vision API.
+**INPUT:**  The images are **cropped** manually and given as input.The number plate is cropped perfectly and straighted and given as input for Google Vision API.
 
 **Gray image filter is appiled**
 
