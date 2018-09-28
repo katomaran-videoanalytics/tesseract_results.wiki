@@ -1,5 +1,14 @@
 ## MODEL USED:GOOGLE VISION 
 
+### INPUT IMAGES
+
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/num1.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/rec_c1.jpg) |
+|:---:|:---:|
+| **IMAGE 1**  | **IMAGE 2**| 
+_BEFORE ALIGN_ | _AFTER ALIGN_ | 
+
+***
+
 ### RESULTS
 
 
