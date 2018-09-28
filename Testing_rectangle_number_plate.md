@@ -1,7 +1,25 @@
-# Basic Information
+# BASIC INFORMATION
 
 **MODEL USED:** TESSERACT OCR
 
 **VERSION:** 4.0 BETA
 
 **SYSTEM USED:** UBUNTU 16.04
+
+## TESTING WITH RECTANGLE SHAPED NUMBER PLATE
+
+**Tab 2:** These are the output obtained from **tesseract 4.0.**
+
+**INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
+
+Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+
+**NOTE:** The results are **not satisfied**.
+
+**Tab 3:** These are the output obtained from **tesseract 4.0.**
+
+**INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
+
+Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
+
+**NOTE:** The results are **not satisfied**.
