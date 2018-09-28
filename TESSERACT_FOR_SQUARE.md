@@ -9,6 +9,17 @@
 ## TESTING WITH SQUARE SHAPED NUMBER PLATE
 
 
+### INPUT IMAGES
+
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/num11.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/squ_c.jpg) |![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/squ_g.jpg) |
+|:---:|:---:|:---:|
+| **IMAGE 1**  | **IMAGE 2**| **IMAGE 3** |
+_UNCROPPED IMAGES_ | _CROPPED IMAGES_ | GRAY_SCALED IMAGES |
+
+***
+
+### RESULTS
+
 | ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_uncrop12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_uncrop13.png)
 |:---:|:---:|
 | **TABLE 1**  | **TABLE 2**|
