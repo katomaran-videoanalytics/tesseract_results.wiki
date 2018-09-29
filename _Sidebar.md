@@ -11,3 +11,7 @@
 [TESSERACT OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/TESSERACT_FOR_SQUARE)
 
 [GOOGLE VISION OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_SQUARE)
+
+**PREPROCESS**
+
+[COLOR INVERSION](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/COLOR_INVERSION)
