@@ -7,6 +7,9 @@
 | **IMAGE 1**  | **IMAGE 2**| 
 _BEFORE ALIGN_ | _AFTER ALIGN_ | 
 
+**INPUT IMAGES URL:** https://drive.google.com/open?id=1Xr4gUxbZYHCgbOQiNOMO-peXyEtCph_D
+
+
 ***
 
 ### RESULTS
