@@ -15,6 +15,9 @@
 | **IMAGE 1**  | **IMAGE 2**| **IMAGE 3** |
 _UNCROPPED IMAGES_ | _CROPPED IMAGES_ | GRAY_SCALED IMAGES |
 
+**INPUT IMAGES URL:** https://drive.google.com/open?id=1Xr4gUxbZYHCgbOQiNOMO-peXyEtCph_D
+
+
 ***
 
 
