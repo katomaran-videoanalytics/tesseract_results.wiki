@@ -27,26 +27,24 @@ _BEFORE INVERSION_ | _AFTER INVERSION_ |
 
 | ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/rec_go_invert.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_go_invert.png)
 |:---:|:---:|
-| **TABLE 3**  | **TABLE 4**|
+| **TABLE 1**  | **TABLE 2**|
  _OUTPUT FOR INVERTED RECTANGLE IMAGE_  | _OUTPUT FOR INVERTED SQUARE IMAGE_
 
 
-**Tab 3: COMPARISON OF GOOGLE VISION OCR (BEFORE ALIGN VS AFTER ALIGN  WITHOUT FILTER)**
+**Tab 1: RESULTS FOR INVERTED RECTANGLE IMAGE**
 
 These are the output obtained from **GOOGLE VISION API**.
 
-**INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
+**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
 
-**No filter is appiled**
 
-**NOTE:** The results are **Good compared to uncropped images**.
+**NOTE:** The results are **GOOD**.
 
-**Tab 4:  COMPARISON OF GOOGLE VISION OCR (BEFORE ALIGN VS AFTER ALIGN WITH FILTER)**
+**Tab 2: RESULTS FOR INVERTED SQUARE IMAGE**
 
 These are the output obtained from **GOOGLE VISION API**.
 
-**INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
+**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
 
-**Gray image filter is appiled**
 
-**NOTE:** The results are **Good**.
+**NOTE:** The results are **BETTER**.
