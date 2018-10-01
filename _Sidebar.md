@@ -14,6 +14,6 @@
 
 **PREPROCESS**
 
-## COLOR INVERSION
+### COLOR INVERSION
 
 [USING GOOGLE VISION API](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/USING_GOOGLE_VISION_API)
