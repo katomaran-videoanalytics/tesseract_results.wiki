@@ -1,4 +1,4 @@
-**TESTING**
+### TESTING
 
 **RECTANGLE NUMBER PLATE**
 
@@ -12,9 +12,9 @@
 
 [GOOGLE VISION OCR](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_SQUARE)
 
-**PREPROCESS**
+### PREPROCESSING
 
-### COLOR INVERSION
+**COLOR INVERSION**
 
 [USING GOOGLE VISION API](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_API)
 
