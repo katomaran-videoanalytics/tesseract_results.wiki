@@ -33,36 +33,34 @@ _BEFORE INVERSION_ | _AFTER INVERSION_ |
 
 **Tab 1: RESULTS FOR INVERTED RECTANGLE IMAGE WITH PSM 12**
 
-These are the output obtained from **TESSERACT**.
+* These are the output obtained from **TESSERACT**.
 
-**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
+* **INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
 
-**NOTE:** The results are **BETTER** compared to previous tesseract ouputs.
+* **NOTE:** The results are **BETTER** compared to previous tesseract ouputs.
 
 **Tab 2: RESULTS FOR INVERTED SQUARE IMAGE WITH PSM11**
 
-These are the output obtained from **TESSERACT**.
+* These are the output obtained from **TESSERACT**.
 
-**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
-
-
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 11')**
+* **INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
 
 
-**NOTE:** The results are **NOT SATISFIED**.
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 11')**
 
 
-**Tab 3: RESULTS FOR INVERTED SQUARE IMAGE WITH PSM12*
-
-These are the output obtained from **TESSERACT**.
-
-**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
-
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+* **NOTE:** The results are **NOT SATISFIED**.
 
 
+**Tab 3: RESULTS FOR INVERTED SQUARE IMAGE WITH PSM12**
 
-**NOTE:** The results are **NOT SATISFIED**.
+* These are the output obtained from **TESSERACT**.
+
+* **INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
+
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+
+* **NOTE:** The results are **NOT SATISFIED**.
 
