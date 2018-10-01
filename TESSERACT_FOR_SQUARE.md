@@ -31,19 +31,19 @@ _UNCROPPED IMAGES_ | _CROPPED IMAGES_ | GRAY_SCALED IMAGES |
 
 **Tab 1:** These are the output obtained from **tesseract 4.0.**
 
-**INPUT:**  The images are **uncropped** and given as input.
+ * **INPUT:**  The images are **uncropped** and given as input.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+ *  Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
 
-**NOTE:** The results are **not satisfied**.
+ * **NOTE:** The results are **not satisfied**.
 
 **Tab 2:** These are the output obtained from **tesseract 4.0.**
 
-**INPUT:**  The images are **uncropped** and given as input.
+* **INPUT:**  The images are **uncropped** and given as input.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
-**NOTE:** The results are **not satisfied**.
+* **NOTE:** The results are **not satisfied**.
 
 | ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_psm12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_psm13.png)
 |:---:|:---:|
@@ -53,19 +53,19 @@ Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
 **Tab 3:** These are the output obtained from **tesseract 4.0**.
 
-**INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
+* **INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
 
-**NOTE:** The results are **not satisfied.**
+* **NOTE:** The results are **not satisfied.**
 
 **Tab 4:** These are the output obtained from **tesseract 4.0.**
 
-**INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
+* **INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
-**NOTE:** The results are **not satisfied**.  
+* **NOTE:** The results are **not satisfied**.  
 
 | ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_gray_psm12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_gray_psm13.png)
 |:---:|:---:|
@@ -74,16 +74,16 @@ Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
 **Tab 5:** These are the output obtained from **tesseract 4.0**.
 
-**INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract. Gray_scale filter is applied and given as input.
+* **INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract. Gray_scale filter is applied and given as input.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
 
-**NOTE:** The results are **not satisfied**.
+* **NOTE:** The results are **not satisfied**.
 
 **Tab 6:** These are the output obtained from **tesseract 4.0.**
 
-**INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract. Gray_scale filter is applied and given as input.
+* **INPUT:**  The images are **cropped** manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract. Gray_scale filter is applied and given as input.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
-**NOTE:** The results are **not satisfied.**      
+* **NOTE:** The results are **not satisfied.**      
