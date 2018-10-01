@@ -17,3 +17,6 @@
 ### COLOR INVERSION
 
 [USING GOOGLE VISION API](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_API)
+
+[USING TESSERACT](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/TESSERACT)
+
