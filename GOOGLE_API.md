@@ -19,9 +19,9 @@ _BEFORE INVERSION_ | _AFTER INVERSION_ |
 
 **INPUT IMAGES URL:** https://drive.google.com/open?id=1Xr4gUxbZYHCgbOQiNOMO-peXyEtCph_D
 
-* Results for **Square number plate** using  without color inversion is discussed [here](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_SQUARE).
+* Results for **Square number plate** using **GOOGLE API** without color inversion is discussed [here](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_SQUARE).
 
-* Results for **Rectangle number plate** using tessearct without color inversion is discussed [here](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_RECTANGLE).
+* Results for **Rectangle number plate** using **GOOGLE API** without color inversion is discussed [here](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_RECTANGLE).
 
 
 ***
