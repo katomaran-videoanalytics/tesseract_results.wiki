@@ -30,16 +30,16 @@ _(tessaract with config=('-l eng --oem 3 --psm 12') )_ | _(tessaract with config
 
 **Tab 1:** These are the output obtained from **tesseract 4.0.**
 
-**INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
+* **INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 12')**
 
-**NOTE:** The results are **not satisfied**.
+* **NOTE:** The results are **not satisfied**.
 
 **Tab 2:** These are the output obtained from **tesseract 4.0.**
 
-**INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
+* **INPUT:**  The images are cropped manually and given as input. The number plate is cropped perfectly and straighted and given as input for tesseract.
 
-Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
+* Configuration of this tesseract is **config=('-l eng --oem 3 --psm 13')**
 
-**NOTE:** The results are **not satisfied**.
+* **NOTE:** The results are **not satisfied**.
