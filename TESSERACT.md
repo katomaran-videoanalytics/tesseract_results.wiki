@@ -1,0 +1,61 @@
+## MODEL USED: TESSERACT 
+
+### INPUT IMAGES
+
+**INVERSION OF RECTANGLE IMAGE**
+
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/rec_c2.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/inv_num2.jpg) |
+|:---:|:---:|
+| **IMAGE 1**  | **IMAGE 2**| 
+_BEFORE INVERSION_ | _AFTER INVERSION_ | 
+
+**INVERSION OF SQUARE IMAGE**
+
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq7.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/inv_sq7.jpg) |
+|:---:|:---:|
+| **IMAGE 3**  | **IMAGE 4**| 
+_BEFORE INVERSION_ | _AFTER INVERSION_ | 
+
+
+**INPUT IMAGES URL:** https://drive.google.com/open?id=1Xr4gUxbZYHCgbOQiNOMO-peXyEtCph_D
+
+
+***
+
+### RESULTS
+
+
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t_inv_rectpsm12.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t_invsq_psm11.png)| ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t_invsq_psm12.png) 
+|:---:|:---:|:---:|
+| **TABLE 1**  | **TABLE 2**|**TABLE 3**|
+ _OUTPUT FOR INVERTED RECTANGLE IMAGE (**PSM12**)_  | _OUTPUT FOR INVERTED SQUARE IMAGE (**PSM11**)_| _OUTPUT FOR INVERTED SQUARE IMAGE (**PSM12**)_
+
+
+**Tab 1: RESULTS FOR INVERTED RECTANGLE IMAGE WITH PSM 12**
+
+These are the output obtained from **TESSERACT**.
+
+**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
+
+
+**NOTE:** The results are **BETTER** compared to previous tesseract ouputs.
+
+**Tab 2: RESULTS FOR INVERTED SQUARE IMAGE WITH PSM11**
+
+These are the output obtained from **TESSERACT**.
+
+**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
+
+
+**NOTE:** The results are **NOT SATISFIED**.
+
+
+**Tab 3: RESULTS FOR INVERTED SQUARE IMAGE WITH PSM12**
+
+These are the output obtained from **TESSERACT**.
+
+**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Tesseract.
+
+
+**NOTE:** The results are **NOT SATISFIED**.
+
