@@ -19,7 +19,9 @@ _BEFORE INVERSION_ | _AFTER INVERSION_ |
 
 **INPUT IMAGES URL:** https://drive.google.com/open?id=1Xr4gUxbZYHCgbOQiNOMO-peXyEtCph_D
 
+* Results for **Square number plate** using  without color inversion is discussed [here](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_SQUARE).
 
+* Results for **Rectangle number plate** using tessearct without color inversion is discussed [here](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_RECTANGLE).
 
 
 ***
@@ -35,18 +37,18 @@ _BEFORE INVERSION_ | _AFTER INVERSION_ |
 
 **Tab 1: RESULTS FOR INVERTED RECTANGLE IMAGE**
 
-These are the output obtained from **GOOGLE VISION API**.
+* These are the output obtained from **GOOGLE VISION API**.
 
-**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
+* **INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
 
 
-**NOTE:** The results are **GOOD**.
+* **NOTE:** The results are **GOOD**.
 
 **Tab 2: RESULTS FOR INVERTED SQUARE IMAGE**
 
-These are the output obtained from **GOOGLE VISION API**.
+* These are the output obtained from **GOOGLE VISION API**.
 
-**INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
+* **INPUT:**  The images are cropped manually and the image is **color inverted** and given as input. The number plate is cropped perfectly and straighted and given as input for Google Vision API.
 
 
-**NOTE:** The results are **BETTER**.
+* **NOTE:** The results are **BETTER**.
