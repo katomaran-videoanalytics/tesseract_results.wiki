@@ -29,7 +29,7 @@ _BEFORE INVERSION_ | _AFTER INVERSION_ |
 ### RESULTS
 
 
-| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/rec_go_invert.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq_go_invert.png)
+| ![withoutfilter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t2_google_invrec.png) | ![filter](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t2_google_invsqu.png)
 |:---:|:---:|
 | **TABLE 1**  | **TABLE 2**|
  _OUTPUT FOR INVERTED RECTANGLE IMAGE_  | _OUTPUT FOR INVERTED SQUARE IMAGE_
