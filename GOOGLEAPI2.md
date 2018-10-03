@@ -4,14 +4,14 @@
 
 **INVERSION OF RECTANGLE IMAGE**
 
-| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/rec_c2.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/inv_num2.jpg) |
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t2_rec.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t2_invrec.jpg) |
 |:---:|:---:|
 | **IMAGE 1**  | **IMAGE 2**| 
 _BEFORE INVERSION_ | _AFTER INVERSION_ | 
 
 **INVERSION OF SQUARE IMAGE**
 
-| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/sq7.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/inv_sq7.jpg) |
+| ![rec12](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t2_squ.jpg) |  ![rec13](https://github.com/katomaran-videoanalytics/tesseract_results/blob/master/t2_invsqu.jpg) |
 |:---:|:---:|
 | **IMAGE 3**  | **IMAGE 4**| 
 _BEFORE INVERSION_ | _AFTER INVERSION_ | 
