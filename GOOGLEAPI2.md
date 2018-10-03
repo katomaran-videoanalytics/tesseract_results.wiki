@@ -17,7 +17,7 @@ _BEFORE INVERSION_ | _AFTER INVERSION_ |
 _BEFORE INVERSION_ | _AFTER INVERSION_ | 
 
 
-**INPUT IMAGES URL:** https://drive.google.com/open?id=1Xr4gUxbZYHCgbOQiNOMO-peXyEtCph_D
+**INPUT IMAGES URL:** https://drive.google.com/open?id=1ImiVq5JU7TT2ssNf8InjtdbTFrntXqcA
 
 * Results for **Rectangle number plate** using **GOOGLE API** without color inversion is discussed [here](https://github.com/katomaran-videoanalytics/tesseract_results/wiki/GOOGLE_FOR_RECTANGLE).
 
